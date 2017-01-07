@@ -28,7 +28,7 @@ Let's disassemble the first request: `4317.5999 (8424.15088) RpcClientCall/Stop 
 
 You may later check in [RpcView](http://rpcview.org/) which method exactly was called by our process. For example:
 
-FIXME
+![rpcview-screenshot](https://raw.githubusercontent.com/lowleveldesign/wtrace/master/docs/rpcview-screenshot.png)
 
 You may also send the output of the wtrace to **[procmon](https://technet.microsoft.com/en-us/sysinternals/processmonitor)** using **[send2procmon](https://github.com/lowleveldesign/send2procmon)**, for example (procmon must be running and recording):
 
