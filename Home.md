@@ -1,5 +1,3 @@
-# Wtrace wiki
-
 ## TOC
 
-- [How to trace RPC calls?]()
+### [How to trace RPC calls?]()
