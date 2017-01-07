@@ -2,4 +2,4 @@
 
 ### [Filtering wtrace output](Filtering-Output)
 
-### [How to trace RPC calls?](Tracing-RPC)
+### [Tracing RPC calls with wtrace](Tracing-RPC)
