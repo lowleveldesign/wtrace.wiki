@@ -12,7 +12,7 @@ Wtrace.exe produces strings in the output. To filter all the `FileIO/Write` oper
 
 ### Quick and dirty: use wtrace assembly as a module
 
-Rename wtrace.exe to wtrace.dll and load it as a module `Import-Module .\wtrace.dll`. You should have a new cmdlet available: **Invoke-Wtrace**, which will produce on the output object of type `PowerShellWtraceEvent`:
+Rename wtrace.exe to wtrace.dll and load it as a module `Import-Module .\wtrace.dll`. You should have a new cmdlet available: **Invoke-Wtrace**, which will produce on the output objects of type `PowerShellWtraceEvent`:
 
 ```csharp
     public class PowerShellWtraceEvent
