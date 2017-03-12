@@ -1,5 +1,5 @@
-## TOC
+## Table of Contents
 
-### [Filtering wtrace output](Filtering-Output)
+### [PowerShell support](PowerShell-support)
 
 ### [Tracing RPC calls with wtrace](Tracing-RPC)
