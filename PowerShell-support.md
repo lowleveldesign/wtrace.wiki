@@ -33,4 +33,4 @@ You may later filter them in the way you want.
 
 ### Full support: PowerTrace module
 
-[PowerTrace](https://github.com/lowleveldesign/PowerTrace) module loads wtrace as one of its nested modules. After importing PowerTrace (`ImportModule PowerTrace`) you will have the **Invoke-Wtrace** command available in the session.
+[PowerTrace](https://github.com/lowleveldesign/PowerTrace) module loads wtrace as one of its nested modules. Simply clone the repo to your modules folder. After importing PowerTrace (`ImportModule PowerTrace`) you will have the **Invoke-Wtrace** command available in the session. PowerTrace gives you nice formatting of the output, and I hope that in the future it will contain some more interesting tracing commands.
